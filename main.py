@@ -7,8 +7,8 @@ Stdlib only. Exactly one line, 1-120 characters, UTF-8.
 import os
 
 EXCUSE = (
-    "I was ready on time, but the cat sat on my laptop and, "
-    "legally, I couldn't move until she did."
+    "I got stuck in the revolving door for three rotations, coffee "
+    "in hand, and by the time I got out, so had the meeting."
 )
 
 
